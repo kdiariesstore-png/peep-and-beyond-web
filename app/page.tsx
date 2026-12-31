@@ -11,6 +11,7 @@ import { CartDrawer } from "../components/cart-drawer";
 import { Footer } from "../components/footer";
 import { BoxPaths } from "../components/box-paths";
 import { ProductsShop } from "../components/products-shop";
+import { AmazonBooks } from "../components/amazon-books";
 import { useCart } from "../lib/cart/cart-context";
 import { buildCartItem } from "../lib/cart/build-cart-item";
 import { createDefaultCustomization } from "../lib/product";
@@ -35,6 +36,7 @@ export default function HomePage() {
         <ProductsShop onAdded={() => setShowCart(true)} />
         <ThreeMoments />
         <InsideTheBox onOrderClick={() => setShowCustomize(true)} />
+        <AmazonBooks />
       </main>
       <Footer />
 
