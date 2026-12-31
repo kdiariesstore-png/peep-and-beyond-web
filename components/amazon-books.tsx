@@ -8,6 +8,7 @@ const BOOKS = [
   { src: "/images/peep-storybook-cover-en.jpg", alt: "Peep the Dinosaur: A Leap of Joy" },
   { src: "/images/amazon-abc-activity-book.jpg", alt: "Preschool ABC Activity Book" },
   { src: "/images/amazon-ask-professor-peep.jpg", alt: "Ask Professor Peep! 400 Curious Questions About Our World" },
+  { src: "/images/amazon-lulu-little-seed.jpg", alt: "Lulu and the Little Seed" },
 ];
 
 export function AmazonBooks() {
@@ -20,9 +21,9 @@ export function AmazonBooks() {
       <p className="mt-2 text-sm">
         {ar ? "كتب بالإنجليزية للأطفال، تُطلب من أمازون" : "Children's books, available to order on Amazon"}
       </p>
-      <div className="mx-auto mt-6 flex max-w-2xl items-center justify-center gap-4">
+      <div className="mx-auto mt-6 grid max-w-2xl grid-cols-2 items-center gap-4 sm:grid-cols-4">
         {BOOKS.map((book) => (
-          <a key={book.src} href={AMAZON_URL} target="_blank" rel="noreferrer" className="w-1/3">
+          <a key={book.src} href={AMAZON_URL} target="_blank" rel="noreferrer" className="block">
             <img src={book.src} alt={book.alt} loading="lazy" className="w-full rounded-xl shadow-md" />
           </a>
         ))}
